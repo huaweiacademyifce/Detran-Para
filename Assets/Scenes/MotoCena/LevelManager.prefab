@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5103439876678461730
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8839070497241551413}
+  - component: {fileID: 8234355915918953152}
+  - component: {fileID: 6126978663087026254}
+  m_Layer: 0
+  m_Name: LevelManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8839070497241551413
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5103439876678461730}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8234355915918953152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5103439876678461730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31d3dd790914d974fb19b2b1c0e28572, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MotoChecklist.ChecklistManager
+  groupConfigs:
+  - group: 0
+    displayLabel: Capacete colocado
+    points: 20
+    checkedFeedback: "Capacete verificado. Ele \xE9 essencial para proteger a cabe\xE7a
+      em caso de queda."
+  - group: 1
+    displayLabel: Viseira instalada ou abaixada
+    points: 15
+    checkedFeedback: Viseira verificada. Ela protege os olhos contra vento, poeira
+      e insetos.
+  - group: 2
+    displayLabel: Gasolina suficiente
+    points: 15
+    checkedFeedback: "Combust\xEDvel verificado. Antes de sair, confirme se h\xE1
+      gasolina suficiente."
+  - group: 3
+    displayLabel: Retrovisores ajustados
+    points: 15
+    checkedFeedback: "Retrovisores verificados. Eles ajudam a perceber ve\xEDculos
+      ao redor."
+  - group: 4
+    displayLabel: "Pneus em boas condi\xE7\xF5es"
+    points: 20
+    checkedFeedback: "Pneus verificados. Pneus em boas condi\xE7\xF5es aumentam a
+      seguran\xE7a e a estabilidade."
+  - group: 5
+    displayLabel: Farol funcionando
+    points: 15
+    checkedFeedback: Farol verificado. Ele melhora a visibilidade, mesmo durante
+      o dia.
+  finishIncompleteFeedback: "Voc\xEA tentou sair sem concluir todo o checklist. Revise
+    os itens pendentes antes de pilotar."
+  finishCompleteFeedback: "Parab\xE9ns! Voc\xEA concluiu todo o checklist de seguran\xE7a
+    antes de sair."
+  resultPerfectMessage: "Parab\xE9ns! Voc\xEA est\xE1 pronto para sair com mais seguran\xE7a."
+  resultMediumMessage: "Voc\xEA verificou alguns itens importantes, mas ainda deixou
+    pontos de seguran\xE7a pendentes."
+  resultLowMessage: "Aten\xE7\xE3o! Sair sem verificar os itens b\xE1sicos aumenta
+    o risco de acidentes."
+--- !u!114 &6126978663087026254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5103439876678461730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6131bee7c3efbc344b26100f2ebeb8ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MotoChecklist.MotorcycleGarageLevelManager
+  checklistManager: {fileID: 8234355915918953152}
+  interactables: []
+  items: []
